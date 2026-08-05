@@ -17,7 +17,7 @@ explanations — all with an emphasis on measured, honestly-reported results rat
 ones.
 
 A full, detailed execution runbook covering every phase of this project (from the very first
-node ingested through the final real-data validation) is available in [`report/`](./report).
+node ingested through the final real-data validation) is available in [`report/`](./RunBook).
 
 ## Repository Structure
 
