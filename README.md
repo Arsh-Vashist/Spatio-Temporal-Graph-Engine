@@ -17,7 +17,7 @@ explanations — all with an emphasis on measured, honestly-reported results rat
 ones.
 
 A full, detailed execution runbook covering every phase of this project (from the very first
-node ingested through the final real-data validation) is available in [`report/`](./RunBook).
+node ingested through the final real-data validation) is available in [`RunBook_Task_4_5.pdf`](RunBook_Task_4_5.pdf).
 
 ## Repository Structure
 
@@ -37,11 +37,8 @@ node ingested through the final real-data validation) is available in [`report/`
 │   ├── train_real_classifier.py  # Real ResNet-18 transfer learning
 │   ├── real_explainability.py    # Grad-CAM + CAM on the real model
 │   └── ... (see file for full list)
-├── report/                 # Final LaTeX runbook (Overleaf-ready)
-│   ├── main.tex
-│   ├── part1.tex / part2.tex / part3.tex
-│   └── images/               # Screenshots referenced by the report
-└── docs/                   # (optional) final compiled PDF, presentation slides
+|
+└── RunBook_Task_4_5.pdf                   # final compiled PDF, presentation slides
 ```
 
 ## Setup
