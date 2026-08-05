@@ -1,0 +1,67 @@
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# ============================================================
+# Virtual environments
+# ============================================================
+venv/
+.venv/
+env/
+
+# ============================================================
+# Large / regenerable model files
+# (these can always be recreated by re-running the training
+# scripts -- no need to bloat the repo with them)
+# ============================================================
+*.pth
+simple_lenet.pth
+simple_camnet.pth
+real_classifier.pth
+
+# ============================================================
+# Real dataset images and videos -- PRIVACY: contains real,
+# identifiable people. Do NOT commit these unless you have
+# explicit permission and understand the implications.
+# ============================================================
+Matched_Frames/
+real_dataset_output/
+real_dataset_split/
+crop_verification/
+Dataset_Ankush/
+
+# ============================================================
+# Generated logs, temp test files, caches
+# ============================================================
+ingest_log.txt
+ingest_log_all.txt
+*.log
+test_revisit.json
+test_day5.json
+sample_real_record.json
+_regression_test_tmp.json
+data/
+report_assets/*.png
+
+# ============================================================
+# LaTeX build artifacts (Overleaf/local compile junk)
+# ============================================================
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.toc
+
+# ============================================================
+# OS/editor junk
+# ============================================================
+.DS_Store
+Thumbs.db
+.vscode/
